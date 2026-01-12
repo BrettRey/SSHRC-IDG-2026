@@ -1,0 +1,140 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\setlist{noitemsep,topsep=4pt}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+\textbf{\large Supporting Sections}\\[0.5em]
+\textbf{LLMs as "Virtual Informants" for Grammaticality Judgments}
+\end{center}
+
+%-----------------------------------------------------------------------
+\section*{Summary of Proposal}
+%-----------------------------------------------------------------------
+
+This project tests whether large language models (LLMs) can serve as reliable supplements to human grammaticality judgments in linguistics research. A completed pilot simulation (3,672 trials; Reynolds, 2025) shows that Claude 3.5 Sonnet detects discourse-licensing effects that other models miss, motivating systematic human validation. Over two years, we will: (1) collect human acceptability ratings and compare them to LLM outputs across multiple prompt conditions; (2) extend to additional constructions and develop a cloze task to probe underlying mechanisms; and (3) release an open-source "Virtual Informant" toolkit enabling researchers to screen stimuli with LLMs before committing participant resources. The project addresses a methodological gap at the intersection of computational linguistics and experimental syntax, producing datasets, validated protocols, and practical tools for the research community.
+
+
+
+%-----------------------------------------------------------------------
+\section*{Roles and Responsibilities}
+%-----------------------------------------------------------------------
+
+\subsection*{Principal Investigator: Brett Reynolds}
+\begin{itemize}
+\item Overall project leadership and intellectual direction
+\item Research design: experimental protocols, stimulus construction, LLM prompt engineering
+\item Data analysis: mixed-effects modeling, calibration analysis, human--LLM alignment metrics
+\item Supervision: train and oversee research assistants
+\item Knowledge mobilization: lead manuscript preparation, conference presentations, and workshop/webinar delivery
+\item Ethics: submit and maintain REB protocols; ensure data governance compliance
+\end{itemize}
+
+\textbf{Time commitment:} Approximately 20\% FTE across the project duration.
+
+\subsection*{Research Assistant (1 MA/undergraduate level)}
+\begin{itemize}
+\item Participant recruitment and data collection management (Prolific/CloudResearch)
+\item Stimulus preparation, quality checking, and version control
+\item LLM API runs and output processing
+\item Data cleaning and reproducible reporting (R/Python notebooks)
+\item Literature searches and reference management
+\item Toolkit documentation and testing
+\end{itemize}
+
+\textbf{Time commitment:} 8 hours/week for 40 weeks/year.
+
+\subsection*{Statistical/AI Consultant (as needed)}
+\begin{itemize}
+\item Advise on advanced modeling decisions
+\item Review LLM evaluation protocols for responsible AI alignment
+\item Available on retainer for approximately 10--15 hours total
+\end{itemize}
+
+%-----------------------------------------------------------------------
+\section*{Student Training Plan}
+%-----------------------------------------------------------------------
+
+Research assistants will receive training in:
+
+\begin{enumerate}
+\item \textbf{Experimental methods in linguistics:} Stimulus design, counterbalancing, Latin-square structures, use of online platforms (Prolific, CloudResearch).
+\item \textbf{Computational tools:} Version control (Git), reproducible analysis (R Markdown, Jupyter notebooks), LLM API interaction (Python, structured prompting).
+\item \textbf{Data management:} De-identification, secure storage, open-science practices (preregistration, data sharing).
+\item \textbf{Research communication:} Co-authorship on publications where contributions warrant; presentation coaching for conferences.
+\end{enumerate}
+
+Training will follow SSHRC's "Guidelines for Effective Research Training," emphasizing mentorship, skill development, and responsible conduct of research.
+
+%-----------------------------------------------------------------------
+\section*{Knowledge Mobilization Plan}
+%-----------------------------------------------------------------------
+
+\subsection*{Academic dissemination}
+\begin{itemize}
+\item \textbf{Peer-reviewed publications:} 1--2 journal articles targeting venues such as \textit{Language}, \textit{Glossa}, \textit{Linguistic Inquiry}, or \textit{Behavior Research Methods}.
+\item \textbf{Preprints:} All manuscripts will be posted to PsyArXiv or LingBuzz prior to journal submission to enable rapid community feedback.
+\item \textbf{Conference presentations:} Findings will be presented at major venues including the Canadian Linguistic Association (CLA), Linguistic Society of America (LSA), and AMLaP (Architectures and Mechanisms for Language Processing).
+\end{itemize}
+
+\subsection*{Open resources}
+\begin{itemize}
+\item \textbf{Datasets:} Human ratings and LLM outputs with codebook; released under CC-BY license.
+\item \textbf{"Virtual Informant" Toolkit:} Open-source Python/R package with documentation, tutorials, and worked examples; released under MIT license on GitHub/OSF.
+\item \textbf{Digital Object Identifiers:} Datasets and code will receive DOIs via Zenodo or institutional repository.
+\end{itemize}
+
+\subsection*{Community engagement}
+\begin{itemize}
+\item \textbf{Workshop/webinar:} A 90-minute session for the SSHRC research community on responsible use of LLMs in linguistic and social science research, hosted via Zoom and recorded for asynchronous access.
+\item \textbf{Tutorial publication:} A methods primer (aimed at graduate students and early-career researchers) explaining how to implement LLM-based piloting.
+\end{itemize}
+
+%-----------------------------------------------------------------------
+\section*{Expected Outcomes}
+%-----------------------------------------------------------------------
+
+\begin{enumerate}
+\item \textbf{Empirical findings:} Systematic characterization of human--LLM alignment for grammaticality judgments across constructions and prompt conditions.
+\item \textbf{Datasets:} Publicly available ratings (human and LLM) with stimuli, codebook, and analysis scripts.
+\item \textbf{Toolkit:} Open-source "Virtual Informant" package for LLM-based stimulus screening.
+\item \textbf{Publications:} 1--2 peer-reviewed journal articles; 1 preprint; 1 methods tutorial.
+\item \textbf{Presentations:} 2--3 conference talks or posters.
+\item \textbf{Training:} 1 research assistant trained in experimental linguistics and computational methods.
+\item \textbf{Community resource:} Workshop/webinar on responsible AI use in linguistic research.
+\end{enumerate}
+
+%-----------------------------------------------------------------------
+\section*{Timeline}
+%-----------------------------------------------------------------------
+
+\begin{center}
+\begin{tabular}{@{}lp{9.5cm}@{}}
+\toprule
+\textbf{Period} & \textbf{Milestones and Deliverables} \\
+\midrule
+Month 1 & Submit REB application; finalize stimuli and preregistration; confirm platform accounts (Prolific, CloudResearch, LLM APIs) \\
+Months 2--4 & Launch acceptability study (human data collection); run parallel LLM evaluations; data cleaning \\
+Months 5--8 & Analyze alignment; refine prompts; prepare cloze materials; interim progress report \\
+Months 9--12 & Cloze study data collection; toolkit beta development; submit first preprint/article \\
+Months 13--18 & Extend to 2--3 new constructions; robustness analyses; release toolkit beta; second article draft \\
+Months 19--24 & Final synthesis; toolkit v1.0 release; workshop/webinar; conference presentations; close-out report \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%-----------------------------------------------------------------------
+\section*{Contributions (In-Kind)}
+%-----------------------------------------------------------------------
+
+\textbf{Expected Parrot / Robin Horton (CEO):} Has offered free platform access and participant funding for the Phase 1 acceptability study (\textit{whose} experiment, $n \approx 300$ participants). Estimated value: \$4,000--5,000. This in-kind contribution covers participant incentives and platform fees for Phase 1, allowing grant funds to support Phase 2 extension studies. The contribution strengthens feasibility and demonstrates industry partnership support.
+
+\end{document}

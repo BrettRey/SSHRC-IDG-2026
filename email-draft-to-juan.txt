@@ -1,0 +1,24 @@
+ARCHIVE (meeting completed Jan 9, 2026)
+
+Subject: Pre-read for SSHRC IDG 2026 chat (LLMs as virtual informants)
+
+Hi Juan,
+
+Thanks for the quick reply and for meeting on Monday (Dec 1). I’m attaching a short pre-read so you can see where the project sits relative to the IDG criteria:
+
+- SSHRC-IDG-2026-Concept-Note.md (2 pages)
+- Budget-and-Timeline.md (lean vs robust scenarios)
+- llm-simulation-report.pdf (6-page pilot with Claude/Codex/Gemini)
+- sample_materials/all_items.csv (stimulus example)
+
+I can also share the full preregistration and raw LLM simulation CSVs if useful, or a brief note on the small human pilot I ran.
+
+Goals for the call:
+1) Confirm fit with IDG and Humber’s internal steps before the Feb 2, 2026 deadline.
+2) Get guidance on budget categories (RA rates, platform/API procurement, OA/knowledge mobilization).
+3) Align on deliverables and timeline (1-year lean vs 2-year robust path).
+
+Happy to adjust the scope to match Humber’s priorities. Thanks again, and talk Monday.
+
+Best,
+Brett

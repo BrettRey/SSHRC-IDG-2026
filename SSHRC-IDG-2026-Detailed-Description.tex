@@ -1,0 +1,138 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\setlist{noitemsep,topsep=4pt}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+
+% SSHRC style: no title page, references don't count toward page limit
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+\textbf{\large Detailed Description}\\[0.5em]
+\textbf{LLMs as "Virtual Informants" for Grammaticality Judgments}
+\end{center}
+
+\section*{Objectives}
+
+This project investigates whether large language models (LLMs) can serve as reliable, bias-aware supplements to human grammaticality judgments in linguistics and psycholinguistics research. Grammaticality judgments---intuitions about whether a sentence is acceptable in a language---form the empirical backbone of linguistic theory. Yet collecting such judgments is slow, expensive, and often limited by convenience sampling. If LLMs could provide calibrated, preliminary ratings, researchers could screen stimuli more efficiently, identify promising constructions, and allocate human participant resources more strategically.
+
+\textbf{Research questions:}
+\begin{enumerate}
+\item How closely do LLM acceptability ratings track human judgments across English constructions, beginning with independent relative clauses with \textit{whose}?
+\item Which discourse and pragmatic cues (e.g., definiteness, givenness, animacy) improve or degrade alignment between LLM and human ratings?
+\item Can LLM-derived priors accelerate experiment design without introducing systematic biases that distort downstream human studies?
+\end{enumerate}
+
+These questions address a methodological gap at the intersection of computational linguistics, psycholinguistics, and experimental syntax. The answers will determine whether and how LLMs can function as "virtual informants"---rapid, reproducible sources of grammaticality intuitions that complement, rather than replace, human judgment.
+
+\section*{Context}
+
+\subsection*{Theoretical background}
+
+Grammaticality judgments have been central to linguistic argumentation since Chomsky's early work, yet their reliability and validity remain contested. Recent advances in experimental syntax have improved data quality through careful stimulus design and statistical modeling, but these gains come at substantial cost in time and resources.
+
+Simultaneously, LLMs have demonstrated remarkable linguistic competence, generating grammatical text and, in some cases, distinguishing acceptable from unacceptable sentences. This convergence raises a natural question: Can LLMs serve as useful proxies for human intuitions during the early, exploratory stages of linguistic research?
+
+\subsection*{Pilot evidence}
+
+A completed pilot study (Reynolds, 2025, unpublished simulation) compared three LLMs---Claude 3.5 Sonnet, GPT-4, and Gemini 1.5 Pro---on 3,672 trials involving independent relative clauses with \textit{whose}. The target construction involves sentences like:
+
+\begin{quote}
+\textit{A student whose parents both work nights often struggles in school.}
+\end{quote}
+
+These constructions exhibit sensitivity to discourse context: acceptability increases when the antecedent is discourse-given or when pragmatic licensing conditions are met. The pilot revealed:
+
+\begin{itemize}
+\item Claude detected a discourse-licensing effect (+0.66 points on a 7-point scale) that GPT-4 and Gemini missed.
+\item All models showed ceiling effects for clearly grammatical sentences but diverged on borderline cases.
+\item Prompt engineering (adding context, specifying the judgment task) improved alignment for some models but degraded it for others.
+\end{itemize}
+
+These findings motivate human validation: If Claude's sensitivity reflects genuine discourse effects, it may be a useful screening tool. If not, understanding why it diverges from human judgment would clarify LLM limitations.
+
+\subsection*{Fit with IDG objectives}
+
+This project embodies the Insight Development Grant's mandate to support early-stage, high-risk/high-reward research:
+
+\begin{itemize}
+\item \textbf{New research direction:} The "virtual informant" paradigm is unexplored in experimental linguistics; this project establishes foundational evidence.
+\item \textbf{Methodological innovation:} Coupling human experiments with LLM baselines prototypes a mixed human-AI workflow that could accelerate research across the language sciences.
+\item \textbf{Strategic alignment:} The project advances SSHRC priorities in digital scholarship, open science, and responsible AI use in social science and humanities research.
+\end{itemize}
+
+\section*{Methodology}
+
+\subsection*{Phase 1: Human--LLM alignment study (Months 1--8)}
+
+\textbf{Acceptability rating task.} Native English speakers ($n \approx 300$) recruited via Prolific/CloudResearch will rate sentences on a 7-point Likert scale. Stimuli will include the \textit{whose} constructions from the pilot plus matched controls and fillers. A Latin-square design ensures each participant sees one version of each item, balancing discourse conditions.
+
+\textbf{LLM evaluation.} Parallel LLM runs will use prompts matched to the human task. We will evaluate models available at project start, prioritizing widely-used commercial APIs (e.g., Claude, GPT-4 series, Gemini) and at least one open-weight model (e.g., LLaMA, Mistral). We will test multiple prompt framings (zero-shot, few-shot, chain-of-thought) to identify optimal conditions for human--LLM alignment. The budget accommodates model availability changes, as API access patterns evolve rapidly.
+
+\textbf{Analysis.} Mixed-effects models will estimate the correlation between human and LLM ratings, with construction type, discourse condition, and model as predictors. Calibration curves will assess whether LLM scores translate reliably to human probability distributions.
+
+\subsection*{Phase 2: Extension and toolkit development (Months 9--18)}
+
+\textbf{Cloze follow-up.} A second human task ($n \approx 300$) will use cloze (fill-in-the-blank) probes to examine lexical prediction and discourse anchoring. This tests whether LLM divergences reflect deeper differences in processing rather than superficial rating biases.
+
+\textbf{Construction extension.} We will expand to 2--3 additional English constructions known to exhibit gradience (e.g., extraction from relative clauses, comparative correlatives), testing generalizability of the virtual-informant approach.
+
+\textbf{Virtual Informant Toolkit.} We will develop and release an open-source toolkit (Python/R) enabling researchers to run LLM-based pilots before committing participant resources. Documentation will include worked examples and guidance on when LLM ratings are most and least reliable.
+
+\subsection*{Phase 3: Knowledge mobilization (Months 19--24)}
+
+\begin{itemize}
+\item Submit findings to a peer-reviewed journal (target: \textit{Language}, \textit{Glossa}, or \textit{Linguistic Inquiry}).
+\item Release preprint and all datasets under CC-BY license; code under MIT license.
+\item Conduct a workshop/webinar for the SSHRC community on responsible use of LLMs in linguistic research.
+\item Present at major conferences (CLA, LSA, AMLaP, or equivalent).
+\end{itemize}
+
+\subsection*{Ethical considerations}
+
+This research involves minimal risk. All human participants will provide informed consent; data will be de-identified before analysis. No deception is involved. Institutional ethics approval will be obtained in Month 1. Data will be stored on secure university servers and released in aggregate, stripped of identifiers.
+
+\textbf{LLM API and data handling.} Stimulus sentences are constructed examples, not participant-generated text, so no personal information is transmitted to LLM APIs. Phase 1 responses consist solely of numerical ratings (1--7 scale). Phase 2 cloze responses are single-word completions (e.g., filling in a blank with a word like ``the'' or ``which''); these responses are not transmitted to LLM APIs and will be de-identified before analysis. LLM outputs (numerical predictions and brief explanations) contain no personal data. We will use API providers' data-retention opt-out options where available and document provider policies in our ethics protocol.
+
+\subsection*{Timeline summary}
+
+\begin{center}
+\begin{tabular}{@{}lp{10cm}@{}}
+\toprule
+\textbf{Period} & \textbf{Activities} \\
+\midrule
+Months 1--4 & Ethics; finalize materials; run acceptability study (human + LLM); interim report \\
+Months 5--8 & Analysis; prompt refinement; prepare cloze materials \\
+Months 9--12 & Cloze study; write-up; submit first preprint/article \\
+Months 13--18 & Extend to new constructions; robustness checks; toolkit beta release \\
+Months 19--24 & Final synthesis; toolkit v1.0; workshop/webinar; conference presentations \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Contributions to knowledge}
+
+If LLMs prove reliable for certain judgment types, this project will:
+\begin{itemize}
+\item Provide validated protocols for LLM-assisted stimulus screening in linguistics.
+\item Accelerate the pace of empirical syntax research while reducing costs.
+\item Offer a model for responsible AI integration in humanities and social science methodologies.
+\end{itemize}
+
+If LLMs prove unreliable, the project will:
+\begin{itemize}
+\item Characterize the nature and extent of human--LLM divergence for a theoretically significant construction type.
+\item Provide cautionary guidance to prevent inappropriate LLM use in linguistic research.
+\item Offer a template for evaluating LLM reliability in other judgment-based research domains.
+\end{itemize}
+
+Either outcome advances knowledge and serves the research community.
+
+\end{document}

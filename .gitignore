@@ -1,0 +1,18 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# SSHRC materials (not ours to redistribute)
+IDG*.pdf
+*Webinar*.pdf
+
+# OS files
+.DS_Store
